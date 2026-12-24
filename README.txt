@@ -1,0 +1,1 @@
+Open index.html. Draft: no images recovered; all placeholders intentional. Confirm The Ascent completion date, The Protean and Control of Illusion dimensions, and artwork availability. Artwork metadata in artworks.json; static pages need regeneration when updated. Monogram is a typographic placeholder. No PDF yet. Existing site unchanged.
